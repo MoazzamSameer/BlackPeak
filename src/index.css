@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-surface: #131313;
+  --color-surface-container: #201f1f;
+  --color-surface-container-low: #1c1b1b;
+  --color-surface-container-high: #2a2a2a;
+  --color-surface-container-highest: #353534;
+  --color-surface-container-lowest: #0e0e0e;
+  --color-on-surface: #e5e2e1;
+  --color-on-surface-variant: #c6c6c6;
+  --color-outline-variant: #474747;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body selection:bg-white selection:text-black;
+    scroll-behavior: smooth;
+  }
+}
+
+.mask-text {
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCUsI-cBlPLJ0JWOsXGx6O_PNTT21YC0iehDR6QGNjYzhQXs0bY60wEXeLXWQxqDMY3SU-VYGD_vLHDRQAAA6ADxCgKxhqu3JcZgGnXa-J1rL6x0joyAUn15OL4_DWBDThIMdhAhp7ZTWSxOtToXCGrzLdPB2LNokVFCbw8r1TOMCbIGeA1L_ZIBTtQLuMXBzv1L2pRuCRozIsqGbl15WDAROjY0Ia4HHaNA718ddydPiLmMcl9EFvzmUR2Q7QmvAEoC5TGoXRcAPg);
+  background-size: cover;
+  background-position: center;
+}
